@@ -1,0 +1,90 @@
+* {
+    padding: 0px;
+    margin: 0px;
+}
+
+.navbar-brand {
+    font-size: 30px;
+}
+
+/*fontes */
+
+@font-face {
+    font-family: 'h1-custom';
+    src: url(transfonter.org-20251110-220339/AmericanCaptain.woff2);
+}
+
+h1 {
+    font-family: 'h1-custom';
+
+}
+
+#tituloPrincipal {
+    font-size: 50px;
+    background: linear-gradient(270deg,
+            #ff4d4d,
+            #ffb84d,
+            #4dff4d,
+            #4dd2ff,
+            #b84dff,
+            #ff4d4d);
+    background-size: 1000% 100%;
+    color: transparent;
+    background-clip: text;
+    -webkit-background-clip: text;
+    animation: deslizar-cores 8s linear infinite;
+}
+
+
+@keyframes deslizar-cores {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    100% {
+        background-position: 100% 50%;
+    }
+}
+
+/*media queries */
+
+
+/* Extra small devices (portrait phones, less than 576px)*/
+@media (max-width: 575.98px) {
+
+    #tituloPrincipal {
+        font-size: 40px;
+    }
+}
+
+/* Small devices (landscape phones, less than 768px)*/
+@media (max-width: 767.98px) {
+    #tituloPrincipal {
+        font-size: 40px;
+    }
+}
+
+/* Medium devices (tablets, less than 992px)*/
+@media (max-width: 991.98px) {}
+
+/* Large devices (desktops, less than 1200px)*/
+@media (max-width: 1199.98px) {}
+
+/*cores */
+
+.card-cores {
+   height: 300px;
+}
+
+.botao-trocarTema{
+    background-color: aquamarine;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    width: 30%;
+}
+
+.botao-trocarTema:hover{
+    background-color: #ff4d4d;
+    color: #f1f1f1;
+}

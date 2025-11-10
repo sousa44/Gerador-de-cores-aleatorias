@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+    <!-- estilo CSS-->
+    <link rel="stylesheet" href="estilo.css">
+
+    <title>Gerador de cores</title>
+
+    <link rel="shortcut icon" href="paleta-de-cores.png" type="image/x-icon">
+
+    <!-- Bootsrap-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+        integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+
+</head>
+
+<body id="corpo">
+
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light bg-dark">
+            <a class="navbar-brand text-brand" href="#"><img src="cores.png" width="90px" alt=""> </a>
+            <button class="navbar-toggler border border-light" type="button" data-toggle="collapse"
+                data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"> <img src="bar.png" width="30px" alt="icone barra"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item active">
+                        <a class="nav-link text-light" href="#">Home <span class="sr-only">(current)</span></a>
+                    </li>
+                
+
+
+
+                </ul>
+            </div>
+        </nav>
+
+        <div aria-label="trocar tema" class="text-center mt-3">
+            <button type="button" class=" botao-trocarTema" onclick="trocarTema()">Trocar tema</button>
+        </div>
+
+
+        <div class="text-center mt-5">
+
+            <h1 itemprop="headline" id="tituloPrincipal" lang="pt-br">Gerador de cores aletórias</h1>
+
+        </div>
+    </header>
+
+
+    <article id="coresAleatorias"> <!-- cores aleatorias-->
+
+        <div class="container">
+
+            <section id="gerador"> <!-- gerador-->
+
+                <div class="card card-cores">
+
+                    <div class="card-body " id="corResultado">
+
+                        <div class="text-center pt-5">
+
+                            <h5 id="resultadoCor">00</h5>
+
+                        </div>
+
+
+
+
+                    </div>
+
+                    <div class="card-footer ">
+
+                        <div class="text-center" aria-label="Gerar nova cor">
+                            <button class="btn btn-danger btn-lg w-50 p-3 text-uppercase" onclick="gerarCor()">Gerar cor</button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+            </section> <!-- gerador-->
+
+        </div>
+
+    </article> <!-- cores aleatorias-->
+
+
+
+
+
+    <!-- script-->
+
+    <script src="logica.js">
+
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"
+        integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"
+        integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.min.js"
+        integrity="sha384-+sLIOodYLS7CIrQpBjl+C7nPvqq+FbNUBDunl/OZv93DB7Ln/533i8e/mZXLi/P+"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
